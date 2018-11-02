@@ -1,3 +1,3 @@
 Welcome to the gisto wiki!
 
-You can find *</gisto>* site [here](http://www.gistoapp.com), docs [here](http://www.gistoapp.com/docs/), cangelog [here](http://www.gistoapp.com/changelog/)
+You can find *{ gisto }* site [here](https://www.gistoapp.com), docs [here](https://www.gistoapp.com/docs/), change log [here](https://github.com/Gisto/Gisto/blob/master/CHANGELOG.md)
